@@ -11,6 +11,7 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 """
 from os import getenv, path
 from pathlib import Path
+
 from dotenv import load_dotenv
 
 load_dotenv()

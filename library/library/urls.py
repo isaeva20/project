@@ -1,10 +1,11 @@
 from django.contrib import admin
-from django.urls import path, include
-from books.views import HealthCheckView, TestView, MetricsView, DatabaseTestView
+from django.urls import include, path
+
+from books.views import DatabaseTestView, HealthCheckView, MetricsView, TestView
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', include('books.urls')), 
+    path('', include('books.urls')),
     path('health/', HealthCheckView.as_view(), name='health'),
     path('test/', TestView.as_view(), name='test'),
     path('metrics/', MetricsView.as_view(), name='metrics'),
